@@ -1,0 +1,1 @@
+Make an issue report and mention the error and what led up to it, being as detailed as you can. Also report the contents of errorlog.txt.
